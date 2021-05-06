@@ -1,0 +1,1 @@
+Esta wiki es para basarnos en la estructura que tendrá nuestro proyecto, nombramiento de archivos, variables y otra información que sea necesario de conocer.
