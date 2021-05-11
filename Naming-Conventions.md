@@ -32,4 +32,4 @@ Para nuestros selectores utilizaremos la convención de nombres ```kebab-case```
 Para la definir nuestras funciones o métodos en nuestro proyecto utilizaremos la convención de nombres ```camelCase```
 
 ## Variables
-
+Para la definir nuestras variables en nuestro proyecto utilizaremos la convención de nombres ```camelCase```
