@@ -23,4 +23,4 @@ Todos los componentes que pertenecen a los módulos de funcionalidad deben coloc
 En esta sección se encuentran todos los componentes, pipes, directivas, etc. que son compartidos por toda la aplicación. Todos estos componentes deben ir al módulo compartido.
 
 ## Core
-Esta sección es la que contiene todos los servicios que se utilizarán en toda la aplicación. El módulo principal debe importarse solo en el módulo raíz. Otros módulos no deben importar los módulos principales. El ```CoreModule``` debe crearse en la carpeta ``` /src/app/core ```carpeta.
+Esta sección es la que contiene todos los servicios que se utilizarán en toda la aplicación. El módulo principal debe importarse solo en el módulo raíz. Otros módulos no deben importar los módulos principales. El ```CoreModule``` debe crearse en la carpeta ``` /src/app/core ```.
